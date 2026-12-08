@@ -147,6 +147,88 @@
       .input-wrapper { padding: 10px 4%; }
       .msg-content { max-width: 88%; }
     }
+  
+    /* KelivaX premium visual refresh */
+    @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap');
+    :root {
+      --bg: #090d18; --panel: #101827; --panel-2: #151f31; --line: #26334a;
+      --text: #edf3ff; --muted: #91a0b8; --accent: #7c8cff; --accent-2: #42d6c5;
+    }
+    body { background: radial-gradient(ellipse at 55% -20%, #26345b 0%, transparent 48%), var(--bg); color:var(--text); font-family:'DM Sans','Segoe UI',sans-serif; }
+    .sidebar { background:rgba(10,16,29,.94); border-right:1px solid var(--line); padding:18px 14px; backdrop-filter:blur(18px); }
+    .sidebar-title { font-family:'Space Grotesk',sans-serif; font-size:21px; letter-spacing:-.6px; padding:12px 10px 20px; border-bottom-color:var(--line); }
+    .new-chat { background:linear-gradient(115deg,rgba(124,140,255,.16),rgba(66,214,197,.08)); border:1px solid #6578ba55; border-radius:12px; padding:12px 14px; font-weight:600; }
+    .new-chat:hover,.sidebar-btn:hover { background:#1b2940; }
+    .sidebar-bottom { border-top-color:var(--line); padding-top:12px; }
+    .sidebar-btn { color:#b8c5da; padding:11px 12px; border-radius:10px; }
+    .profile-section { padding:12px 10px; border:1px solid transparent; }
+    .profile-section:hover { background:#18243a; border-color:var(--line); }
+    .profile-avatar,.avatar.ai { background:linear-gradient(135deg,var(--accent),var(--accent-2)); box-shadow:0 4px 18px #6578ba44; }
+    .avatar.user { background:linear-gradient(135deg,#9b7bff,#5b68d8); }
+    .header { min-height:62px; padding:12px 22px; border-bottom:1px solid var(--line); background:rgba(9,14,26,.55); backdrop-filter:blur(14px); }
+    .header-title { font-family:'Space Grotesk',sans-serif; letter-spacing:.1px; }
+    .toggle-btn { color:#a8b5cc; }
+    .toggle-btn:hover { background:#1b2940; }
+    .chat-area { padding:42px clamp(20px, 12vw, 220px); gap:24px; scrollbar-color:#354563 transparent; }
+    .welcome { max-width:760px; margin:auto; padding:54px 24px; }
+    .welcome h1,.login-box h1 { font-family:'Space Grotesk',sans-serif; font-size:clamp(38px,5vw,54px); letter-spacing:-2px; background:linear-gradient(110deg,#a9b4ff 10%,#65e5d2 88%); -webkit-background-clip:text; -webkit-text-fill-color:transparent; }
+    .welcome p { color:var(--muted); font-size:16px; margin:12px 0 34px; }
+    .suggestions { gap:12px; }
+    .suggestion-btn { background:rgba(22,33,52,.8); border:1px solid #34445f; color:#cbd6e9; border-radius:14px; padding:12px 17px; transition:transform .2s,border-color .2s,background .2s; }
+    .suggestion-btn:hover { transform:translateY(-2px); background:#1d2c46; border-color:#8293ff; }
+    .msg { gap:13px; }
+    .avatar { width:36px; height:36px; }
+    .msg-content { max-width:min(82%, 820px); }
+    .bubble { padding:15px 18px; border:1px solid transparent; line-height:1.75; }
+    .msg.ai .bubble { background:rgba(19,29,47,.88); border:1px solid #263750; border-radius:5px 18px 18px 18px; box-shadow:0 8px 28px #0002; }
+    .msg.user .bubble { background:linear-gradient(135deg,#38466f,#303e61); border:1px solid #7182c655; border-radius:18px 5px 18px 18px; }
+    .bubble strong { color:#8ee5dc; }
+    .bubble code { background:#0a1221; color:#a9b5ff; }
+    .bubble pre { background:#080f1d; border-color:#2b3a55; }
+    .bubble a { color:#78ded2; }
+    .thinking { background:#17233a; border:1px solid #30415e; }
+    .thinking span { background:var(--accent-2); }
+    .msg-actions { opacity:.55; }
+    .action-btn:hover { background:#24334d; }
+    .input-wrapper { padding:16px clamp(20px, 12vw, 220px) 22px; background:linear-gradient(180deg,transparent,rgba(8,13,24,.96) 25%); }
+    .input-box { background:rgba(18,28,45,.96); border:1px solid #354563; border-radius:20px; padding:14px 16px; box-shadow:0 14px 45px #0005; backdrop-filter:blur(16px); }
+    .input-box:focus-within { border-color:#8293ff; box-shadow:0 0 0 3px #8293ff20,0 14px 45px #0005; }
+    .input-top textarea { color:var(--text); }
+    .input-top textarea::placeholder { color:#7787a2; }
+    .tool-btn,.mic-btn { color:#9aaac3; }
+    .tool-btn:hover,.mic-btn:hover { background:#24334d; color:white; }
+    .send-btn { background:linear-gradient(135deg,#8293ff,#46cfc1); box-shadow:0 4px 14px #6478d955; }
+    .send-btn:hover { background:linear-gradient(135deg,#9aa7ff,#61e0d1); }
+    .login-page { background:#050914c9; backdrop-filter:blur(14px); }
+    .login-box,.modal { background:linear-gradient(145deg,#172238,#101827); border:1px solid #354563; border-radius:22px; box-shadow:0 24px 80px #0009; }
+    .login-box { padding:42px 36px; }
+    .login-box p,.modal p { color:var(--muted); }
+    .login-input { background:#0c1423; border:1px solid #34445f; border-radius:12px; padding:13px 14px; }
+    .login-input:focus { border-color:#8293ff; box-shadow:0 0 0 3px #8293ff20; }
+    .btn-email { background:linear-gradient(110deg,#8293ff,#46cfc1); color:#08111f; }
+    .btn-email:hover { background:linear-gradient(110deg,#a1adff,#70e7d8); }
+    .btn-google,.btn-skip,.modal-close { border-radius:12px; }
+    .btn-skip { border-color:#354563; color:#aab8ce; }
+    .modal-overlay { background:#030713bb; backdrop-filter:blur(8px); }
+    .modal { padding:30px; }
+    .lang-option:hover { background:#1c2a42; }
+    .lang-option.active { background:#7c8cff18; border-color:#7c8cff66; }
+    button { font-family:inherit; }
+    button:focus-visible { outline:2px solid #8fa0ff; outline-offset:3px; }
+    @media (max-width:768px) {
+      .sidebar { background:#0b1220; border-right:1px solid var(--line); }
+      .chat-area { padding:24px 16px; gap:18px; }
+      .input-wrapper { padding:10px 12px 16px; }
+      .welcome { padding:34px 8px; }
+      .welcome h1 { font-size:40px; }
+      .msg-content { max-width:calc(100% - 42px); }
+      .bubble { padding:13px 14px; font-size:14px; }
+      .login-box { width:min(92vw,380px); padding:32px 24px; }
+    }
+    @media (prefers-reduced-motion:reduce) {
+      *,*::before,*::after { animation-duration:.01ms !important; animation-iteration-count:1 !important; scroll-behavior:auto !important; transition-duration:.01ms !important; }
+    }
+
   </style>
 </head>
 <body>
